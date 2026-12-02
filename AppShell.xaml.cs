@@ -1,4 +1,4 @@
-namespace FaceLxDemo;
+namespace FaceSdkDemo;
 
 public partial class AppShell : Shell
 {
