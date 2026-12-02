@@ -1,4 +1,4 @@
-namespace FaceLxDemo.Pages;
+namespace FaceSdkDemo.Pages;
 
 public partial class IdentifyPage : ContentPage
 {

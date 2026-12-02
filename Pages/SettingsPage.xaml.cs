@@ -1,6 +1,6 @@
 using Identixia.FaceSdk;
 
-namespace FaceLxDemo.Pages;
+namespace FaceSdkDemo.Pages;
 
 public partial class SettingsPage : ContentPage
 {
