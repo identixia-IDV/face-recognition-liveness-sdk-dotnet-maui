@@ -1,7 +1,0 @@
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="FaceSdkDemo.Pages.LabPage"
-             Title="Lab"
-             BackgroundColor="#E6E9EF">
-  <Label Margin="20" Text="Lab: detect, liveness, tracker — IdentixiaFaceSdk partials." TextColor="#141A22" />
-</ContentPage>

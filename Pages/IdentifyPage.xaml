@@ -1,7 +1,0 @@
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="FaceSdkDemo.Pages.IdentifyPage"
-             Title="Identify"
-             BackgroundColor="#E6E9EF">
-  <Label Margin="20" Text="1:N identification demo screen." TextColor="#141A22" />
-</ContentPage>

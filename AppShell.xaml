@@ -1,15 +1,13 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+﻿<?xml version="1.0" encoding="UTF-8" ?>
 <Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
        xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
        xmlns:pages="clr-namespace:FaceSdkDemo.Pages"
-       x:Class="FaceSdkDemo.AppShell"
-       Shell.TabBarBackgroundColor="#F7F8FA"
-       Shell.TabBarTitleColor="#0F766E">
+       x:Class="FaceSdkDemo.AppShell">
   <TabBar>
     <ShellContent Title="Overview" Route="Overview" ContentTemplate="{DataTemplate pages:OverviewPage}" />
     <ShellContent Title="People" Route="People" ContentTemplate="{DataTemplate pages:PeoplePage}" />
     <ShellContent Title="Identify" Route="Identify" ContentTemplate="{DataTemplate pages:IdentifyPage}" />
-    <ShellContent Title="Lab" Route="Lab" ContentTemplate="{DataTemplate pages:LabPage}" />
+    <ShellContent Title="SDK lab" Route="Lab" ContentTemplate="{DataTemplate pages:LabPage}" />
     <ShellContent Title="Settings" Route="Settings" ContentTemplate="{DataTemplate pages:SettingsPage}" />
   </TabBar>
 </Shell>
