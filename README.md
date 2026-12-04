@@ -1,6 +1,6 @@
 # Face SDK .NET MAUI demo (Android + iOS only)
 
-Uses published NuGet **Identixia.FaceSdk** `1.3.0-beta.7` from GitHub Packages (no local ProjectReference).
+Uses published NuGet **Identixia.FaceSdk** `1.3.0-beta.9` from GitHub Packages (no local ProjectReference).
 
 Targets: `net8.0-android`, `net8.0-ios` only.
 

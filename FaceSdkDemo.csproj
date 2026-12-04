@@ -30,7 +30,7 @@
     <PackageReference Include="CommunityToolkit.Maui.Camera" Version="1.0.1" />
     <PackageReference Include="Microsoft.Maui.Controls" Version="8.0.100" />
     <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="8.0.1" />
-    <PackageReference Include="Identixia.FaceSdk" Version="1.3.0-beta.7" />
+    <PackageReference Include="Identixia.FaceSdk" Version="1.3.0-beta.9" />
     <!-- Align AndroidX Collection so D8 does not see duplicate LruCacheKt classes. -->
     <PackageReference Include="Xamarin.AndroidX.Collection" Version="1.4.0.1" Condition="$(TargetFramework.Contains('-android'))" />
     <PackageReference Include="Xamarin.AndroidX.Collection.Ktx" Version="1.4.0.1" Condition="$(TargetFramework.Contains('-android'))" />
